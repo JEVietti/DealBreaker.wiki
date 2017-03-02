@@ -6,7 +6,7 @@ NOTE: You may need to login to git through Android Studio at some point during t
 
 2) Then go back to the opening menu of Android Studio and select the Check out project from Version Control-> GitHub
 
-3) Input this link https://github.com/willgoishi/DealBreaker.git into Git Repo URL Then choose your Directories
+3) Input this link https://github.com/jevietti/DealBreaker.git into Git Repo URL Then choose your Directories
 
 4) Hit CLONE!
 
